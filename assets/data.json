@@ -1,6 +1,7 @@
 {
   "login": "mohdziauddin2006-cloud",
-  "generatedAt": "2026-11-27T13:56:10.569Z",
+  "generatedAt": "2026-11-27T14:29:29.327Z",
+  "source": "graphql",
   "profile": {
     "name": "Mohd Zia Uddin",
     "bio": "",
@@ -1846,5 +1847,105 @@
       "contributionCount": 0
     }
   ],
-  "fingerprint": "80de6fa830361b6bb986e35ba02c3d1aacb06c88"
+  "nodes": [
+    {
+      "name": "zai-bridge",
+      "file": "zai-bridge.svg",
+      "htmlUrl": "https://github.com/mohdziauddin2006-cloud/zai-bridge",
+      "description": "Universal 32-to-64-bit Android translation container — Unicorn ARM32 core, Zai-Scale Ultra DLSS-5/FSR temporal upscaler and 2x/3x/4x multi-frame generation in a Material 3 launcher.",
+      "language": "C++",
+      "languageColor": "#f34b7d",
+      "stars": 1,
+      "forks": 0,
+      "pushedAt": "2026-11-26T14:21:10Z",
+      "release": "v4.0.1",
+      "pinned": false,
+      "status": "V4.0.1"
+    },
+    {
+      "name": "superbox",
+      "file": "superbox.svg",
+      "htmlUrl": "https://github.com/mohdziauddin2006-cloud/superbox",
+      "description": "SuperBox 1.3 - one ad-free box for movies, series, anime, live TV and manga, with an embedded open-source VPN. Android APK + Windows Setup.",
+      "language": "JavaScript",
+      "languageColor": "#f1e05a",
+      "stars": 2,
+      "forks": 0,
+      "pushedAt": "2026-11-26T02:07:08Z",
+      "release": "v1.4.1",
+      "pinned": false,
+      "status": "V1.4.1"
+    },
+    {
+      "name": "janseva-final",
+      "file": "janseva-final.svg",
+      "htmlUrl": "https://github.com/mohdziauddin2006-cloud/janseva-final",
+      "description": "JanSeva DPI final build - AI civic grievance system: Telegram intake, Gemini 2.5 Flash statutory routing, role-gated Streamlit audit console, PostgreSQL ledger.",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2026-10-24T14:50:26Z",
+      "release": null,
+      "pinned": false,
+      "status": "ACTIVE"
+    },
+    {
+      "name": "janseva-ai",
+      "file": "janseva-ai.svg",
+      "htmlUrl": "https://github.com/mohdziauddin2006-cloud/janseva-ai",
+      "description": "AI-driven civic grievance system: Telegram intake, Gemini 2.5 Flash routing to statutory bodies, Streamlit social-audit console, self-migrating PostgreSQL ledger. Python 3.11 digital-public-infrastructure core.",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2026-10-24T14:50:23Z",
+      "release": null,
+      "pinned": false,
+      "status": "ACTIVE"
+    },
+    {
+      "name": "campus-bridge",
+      "file": "campus-bridge.svg",
+      "htmlUrl": "https://github.com/mohdziauddin2006-cloud/campus-bridge",
+      "description": "SIH26044 - Academia-Industry Collaboration Portal: an active diagnostic channel linking college Placement Cells with industry demand. React 18 + Vite + Tailwind CSS, Supabase, Firebase, Google GenAI.",
+      "language": "JavaScript",
+      "languageColor": "#f1e05a",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2026-10-24T14:50:21Z",
+      "release": null,
+      "pinned": false,
+      "status": "ACTIVE"
+    },
+    {
+      "name": "watchanybox",
+      "file": "watchanybox.svg",
+      "htmlUrl": "https://github.com/mohdziauddin2006-cloud/watchanybox",
+      "description": "Cross-platform, zero-ad streaming media center for Windows and Android - Electron desktop app and Jetpack Compose mobile client powered by a shared embedded Node.js engine. No accounts, no telemetry, no watch history.",
+      "language": "JavaScript",
+      "languageColor": "#f1e05a",
+      "stars": 1,
+      "forks": 0,
+      "pushedAt": "2026-10-24T14:50:08Z",
+      "release": "v1.0.0",
+      "pinned": false,
+      "status": "V1.0.0"
+    }
+  ],
+  "core": {
+    "name": "mohdziauddin2006-cloud",
+    "file": "mohdziauddin2006-cloud.svg",
+    "htmlUrl": "https://github.com/mohdziauddin2006-cloud/mohdziauddin2006-cloud",
+    "description": "ULTRON // ROGUE CORE - a self-hosted GitHub identity system: animated APNG Ultron hero, generated SVG telemetry panels, contribution matrix, GitHub Actions refresh. No third-party stats services.",
+    "language": "JavaScript",
+    "languageColor": "#f1e05a",
+    "stars": 1,
+    "forks": 0,
+    "pushedAt": "2026-11-27T13:56:11Z",
+    "release": null,
+    "pinned": false,
+    "status": "ACTIVE"
+  },
+  "fingerprint": "779f843c074fd743962c9c13b144ba5bf4f7a361"
 }

@@ -1,12 +1,31 @@
-name: Ultron Telemetry Sync
+name: Ultron HUD Sync
+
+# Rebuilds every generated surface from the GitHub API:
+#   section banners, telemetry, language loadout, contribution matrix,
+#   assets/nodes/*.svg and the NODES block in README.md.
+#
+# Token options, in order of preference:
+#   PROFILE_TOKEN  optional secret. Fine-grained: Contents = Read and write on
+#                  this repo, Metadata = Read. Classic: `repo`.
+#                  A PAT is only needed if you want this workflow's push to
+#                  trigger other workflows (GITHUB_TOKEN pushes never do).
+#   GH_TOKEN       optional secret, same scopes as PROFILE_TOKEN.
+#   GITHUB_TOKEN   automatic; `permissions: contents: write` below is enough
+#                  for public metadata reads and for committing back.
 
 on:
   schedule:
-    - cron: "17 4 * * *"
+    # Every 3 hours. New or renamed repos show up with zero per-repo setup.
+    - cron: "0 */3 * * *"
   workflow_dispatch:
+  repository_dispatch:
+    types: [sync-profile]
   push:
     branches:
       - main
+    # Script/workflow edits only. Commits made by this workflow carry
+    # [skip ci], and generated assets are deliberately excluded so an
+    # auto-commit can never re-trigger itself.
     paths:
       - "scripts/**"
       - ".github/workflows/ultron-sync.yml"
@@ -15,36 +34,49 @@ permissions:
   contents: write
 
 concurrency:
-  group: ultron-telemetry
+  group: ultron-hud-sync
   cancel-in-progress: true
 
 jobs:
   refresh:
-    name: Rebuild telemetry cards
+    name: Rebuild HUD surfaces
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
 
       - name: Set up Node
         uses: actions/setup-node@v4
         with:
           node-version: 20
 
-      - name: Render Ultron telemetry
+      - name: Rebuild section banners
+        run: python3 scripts/build-section-headers.py
+
+      - name: Render telemetry, nodes and README block
         env:
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_TOKEN: ${{ secrets.PROFILE_TOKEN || secrets.GH_TOKEN || secrets.GITHUB_TOKEN }}
           GH_LOGIN: ${{ github.repository_owner }}
         run: node scripts/generate-assets.mjs
 
-      - name: Commit refreshed SVGs
+      - name: Commit only when the HUD actually changed
         run: |
-          if [[ -n "$(git status --porcelain -- assets)" ]]; then
-            git config user.name "ultron-core[bot]"
-            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add assets
-            git commit -m "chore: refresh ultron telemetry"
-            git push
-          else
-            echo "Telemetry is already current. No commit required."
+          set -euo pipefail
+          if [ -z "$(git status --porcelain)" ]; then
+            echo "HUD is current. Nothing to commit."
+            exit 0
           fi
+          git status --porcelain
+          git config user.name "ultron-core[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md assets
+          git commit -m "chore(hud): sync telemetry, loadout and neural nodes [skip ci]"
+          for attempt in 1 2 3; do
+            if git pull --rebase --autostash origin "${GITHUB_REF_NAME}" && git push; then
+              break
+            fi
+            echo "Push attempt ${attempt} failed, retrying..."
+            sleep 5
+          done
