@@ -1,6 +1,6 @@
 {
   "login": "mohdziauddin2006-cloud",
-  "generatedAt": "2026-11-29T14:39:32.396Z",
+  "generatedAt": "2026-11-29T21:57:44.133Z",
   "source": "graphql",
   "profile": {
     "name": "Mohd Zia Uddin",
@@ -22,7 +22,7 @@
     "currentStreak": 8,
     "longestStreak": 9,
     "topLanguage": "JavaScript",
-    "totalBytes": 4978701,
+    "totalBytes": 5227143,
     "peak": {
       "count": 30,
       "date": "2026-09-20"
@@ -31,68 +31,68 @@
   "languages": [
     {
       "name": "JavaScript",
-      "size": 2500807,
-      "percent": 50.23011022353019
+      "size": 2606452,
+      "percent": 49.863797489374214
     },
     {
       "name": "Java",
-      "size": 817947,
-      "percent": 16.428923930157683
+      "size": 894665,
+      "percent": 17.115755203176956
     },
     {
       "name": "C++",
       "size": 802057,
-      "percent": 16.109764374281564
+      "percent": 15.344079930470622
     },
     {
       "name": "CSS",
-      "size": 219959,
-      "percent": 4.417999795528995
+      "size": 251919,
+      "percent": 4.819439605918568
     },
     {
       "name": "C",
       "size": 203906,
-      "percent": 4.095566293296183
+      "percent": 3.900907245124153
     },
     {
       "name": "HTML",
-      "size": 150446,
-      "percent": 3.02179223054367
+      "size": 157495,
+      "percent": 3.0130226014478656
     },
     {
       "name": "Objective-C",
       "size": 105152,
-      "percent": 2.112036854593196
+      "percent": 2.0116534022505217
     },
     {
       "name": "Python",
       "size": 79769,
-      "percent": 1.6022050731706923
+      "percent": 1.5260535248413905
     },
     {
       "name": "Kotlin",
       "size": 77546,
-      "percent": 1.5575548722447885
+      "percent": 1.483525512885337
     },
     {
       "name": "PowerShell",
-      "size": 14611,
-      "percent": 0.29347012403436157
+      "size": 39760,
+      "percent": 0.7606449641802414
     },
     {
       "name": "CMake",
       "size": 6092,
-      "percent": 0.1223612343862385
+      "percent": 0.11654550105095651
+    },
+    {
+      "name": "Shell",
+      "size": 2105,
+      "percent": 0.04027056462775172
     },
     {
       "name": "Standard ML",
       "size": 225,
-      "percent": 0.004519251105860746
-    },
-    {
-      "name": "Shell",
-      "size": 184,
-      "percent": 0.0036957431265705653
+      "percent": 0.004304454651422393
     }
   ],
   "weeks": [
@@ -1922,10 +1922,10 @@
     "languageColor": "#f1e05a",
     "stars": 1,
     "forks": 0,
-    "pushedAt": "2026-11-29T04:13:17Z",
+    "pushedAt": "2026-11-29T14:39:33Z",
     "release": null,
     "pinned": false,
     "status": "ACTIVE"
   },
-  "fingerprint": "9d3c234fba0fc7d69b24b9aad53d744db92388b2"
+  "fingerprint": "20e7722105102bf031e462bfa5c1545d2bb5d371"
 }
