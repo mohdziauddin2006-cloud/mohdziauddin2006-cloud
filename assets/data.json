@@ -1,6 +1,6 @@
 {
   "login": "mohdziauddin2006-cloud",
-  "generatedAt": "2026-11-29T21:57:44.133Z",
+  "generatedAt": "2026-11-30T04:46:32.335Z",
   "source": "graphql",
   "profile": {
     "name": "Mohd Zia Uddin",
@@ -9,20 +9,20 @@
     "following": 6
   },
   "stats": {
-    "contributions": 238,
-    "commits": 230,
+    "contributions": 248,
+    "commits": 239,
     "pullRequests": 0,
     "issues": 0,
-    "repositories": 7,
+    "repositories": 8,
     "stars": 6,
     "forks": 0,
     "followers": 2,
     "following": 6,
-    "activeDays": 33,
-    "currentStreak": 8,
+    "activeDays": 34,
+    "currentStreak": 9,
     "longestStreak": 9,
     "topLanguage": "JavaScript",
-    "totalBytes": 5227143,
+    "totalBytes": 5242769,
     "peak": {
       "count": 30,
       "date": "2026-09-20"
@@ -32,67 +32,72 @@
     {
       "name": "JavaScript",
       "size": 2606452,
-      "percent": 49.863797489374214
+      "percent": 49.715179135300446
     },
     {
       "name": "Java",
       "size": 894665,
-      "percent": 17.115755203176956
+      "percent": 17.064741933127323
     },
     {
       "name": "C++",
       "size": 802057,
-      "percent": 15.344079930470622
+      "percent": 15.29834711390107
     },
     {
       "name": "CSS",
       "size": 251919,
-      "percent": 4.819439605918568
+      "percent": 4.805075333282851
     },
     {
       "name": "C",
       "size": 203906,
-      "percent": 3.900907245124153
+      "percent": 3.8892806453994058
     },
     {
       "name": "HTML",
       "size": 157495,
-      "percent": 3.0130226014478656
+      "percent": 3.0040423295399816
     },
     {
       "name": "Objective-C",
       "size": 105152,
-      "percent": 2.0116534022505217
+      "percent": 2.0056576972969817
     },
     {
       "name": "Python",
       "size": 79769,
-      "percent": 1.5260535248413905
+      "percent": 1.521505143560588
     },
     {
       "name": "Kotlin",
       "size": 77546,
-      "percent": 1.483525512885337
+      "percent": 1.4791038857519758
     },
     {
       "name": "PowerShell",
       "size": 39760,
-      "percent": 0.7606449641802414
+      "percent": 0.7583778724563298
+    },
+    {
+      "name": "Verilog",
+      "size": 15626,
+      "percent": 0.2980486075201864
     },
     {
       "name": "CMake",
       "size": 6092,
-      "percent": 0.11654550105095651
+      "percent": 0.1161981388079467
     },
     {
       "name": "Shell",
       "size": 2105,
-      "percent": 0.04027056462775172
+      "percent": 0.04015053877063819
     },
     {
       "name": "Standard ML",
       "size": 225,
-      "percent": 0.004304454651422393
+      "percent": 0.00429162528427249
     }
   ],
   "weeks": [
@@ -1765,15 +1770,15 @@
         {
           "date": "2026-11-29",
           "contributionCount": 3
+        },
+        {
+          "date": "2026-11-30",
+          "contributionCount": 10
         }
       ]
     }
   ],
   "last14": [
-    {
-      "date": "2026-11-16",
-      "contributionCount": 7
-    },
     {
       "date": "2026-11-17",
       "contributionCount": 2
@@ -1825,6 +1830,10 @@
     {
       "date": "2026-11-29",
       "contributionCount": 3
+    },
+    {
+      "date": "2026-11-30",
+      "contributionCount": 10
     }
   ],
   "nodes": [
@@ -1837,10 +1846,24 @@
       "languageColor": "#f1e05a",
       "stars": 3,
       "forks": 0,
-      "pushedAt": "2026-11-29T13:54:21Z",
-      "release": "v1.4.1",
+      "pushedAt": "2026-11-30T04:29:24Z",
+      "release": "v1.4.2",
       "pinned": false,
-      "status": "V1.4.1"
+      "status": "V1.4.2"
+    },
+    {
+      "name": "verilog-labs",
+      "file": "verilog-labs.svg",
+      "htmlUrl": "https://github.com/mohdziauddin2006-cloud/verilog-labs",
+      "description": "Verilog designs written while learning digital design: gates, adders, flip-flops, shift registers and a 9600-baud UART.",
+      "language": "Verilog",
+      "languageColor": "#b2b7f8",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2026-11-30T03:06:40Z",
+      "release": null,
+      "pinned": false,
+      "status": "ACTIVE"
     },
     {
       "name": "zai-bridge",
@@ -1922,10 +1945,10 @@
     "languageColor": "#f1e05a",
     "stars": 1,
     "forks": 0,
-    "pushedAt": "2026-11-29T14:39:33Z",
+    "pushedAt": "2026-11-29T21:57:45Z",
     "release": null,
     "pinned": false,
     "status": "ACTIVE"
   },
-  "fingerprint": "20e7722105102bf031e462bfa5c1545d2bb5d371"
+  "fingerprint": "951d894b0c1104eddc648a18aa60a9f2bf7fd3e9"
 }
