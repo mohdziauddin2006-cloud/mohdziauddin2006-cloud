@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 430" width="1200" height="430" role="img" aria-labelledby="t d">
   <title id="t">Ultron language stack — neural loadout</title>
-  <desc id="d">Language composition for mohdziauddin2006-cloud, led by JavaScript at 50.9 percent.</desc>
+  <desc id="d">Language composition for mohdziauddin2006-cloud, led by JavaScript at 51.0 percent.</desc>
   <defs>
     <linearGradient id="cardBg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#0B0B0E"/>
@@ -115,7 +115,7 @@
       <rect x="32" y="27" width="7" height="7" fill="#E10600" class="pulse"/>
       <text x="50" y="38" font-family="Arial Black, Impact, sans-serif" font-size="15" font-weight="900" letter-spacing="3.2" fill="#D7DEE8">NEURAL LOADOUT</text>
       <text x="32" y="55" font-family="Consolas, SFMono-Regular, Menlo, monospace" font-size="10" letter-spacing="2.2" fill="#5E6470">LANGUAGE STACK / BYTE MASS / SOURCE COMPOSITION</text>
-      <text x="1128" y="33" text-anchor="end" font-family="Consolas, SFMono-Regular, Menlo, monospace" font-size="11" letter-spacing="1.6" fill="#6E7A88">2026.11.30 / 17:35 UTC</text>
+      <text x="1128" y="33" text-anchor="end" font-family="Consolas, SFMono-Regular, Menlo, monospace" font-size="11" letter-spacing="1.6" fill="#6E7A88">2026.12.01 / 08:00 UTC</text>
       <text x="1128" y="51" text-anchor="end" font-family="Consolas, SFMono-Regular, Menlo, monospace" font-size="10" letter-spacing="1.8" fill="#7C8795">LIVE // ROGUE CORE 03 / 06</text>
       <path d="M1 66H1199" stroke="#232C37"/>
       <path d="M806 66H1128" stroke="url(#redRail)" stroke-width="2"/>
@@ -131,28 +131,28 @@
         <g class="reveal" style="animation-delay:0.08s">
           <text x="32" y="112" font-family="Consolas, SFMono-Regular, Menlo, monospace" font-size="10" letter-spacing="1" fill="#FF3B2F">01</text>
           <text x="66" y="112" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" letter-spacing="1.2" fill="#D7DEE8">JAVASCRIPT</text>
-          <text x="280" y="112" text-anchor="end" font-family="Consolas, SFMono-Regular, Menlo, monospace" font-size="10" letter-spacing="1" fill="#576271">2.74 MB</text>
+          <text x="280" y="112" text-anchor="end" font-family="Consolas, SFMono-Regular, Menlo, monospace" font-size="10" letter-spacing="1" fill="#576271">2.84 MB</text>
           <rect x="300" y="104" width="720" height="10" fill="#0E0E12" stroke="#1D1D26"/>
           <g class="fillbar" style="animation-delay:0.20s">
-            <rect x="300" y="104" width="366.4" height="10" fill="url(#barGradHot)"/>
-            <rect x="300" y="104" width="366.4" height="1.2" fill="#FF9A8E" opacity=".85"/>
+            <rect x="300" y="104" width="367.1" height="10" fill="url(#barGradHot)"/>
+            <rect x="300" y="104" width="367.1" height="1.2" fill="#FF9A8E" opacity=".85"/>
           </g>
-          <path d="M666.4 102V116" stroke="#FF6A5E" stroke-width="1.2"/>
-          <text x="1168" y="112" text-anchor="end" font-family="Consolas, SFMono-Regular, Menlo, monospace" font-size="20" font-weight="700" fill="#D7DEE8">50.9<tspan font-size="10" fill="#6A7684">%</tspan></text>
+          <path d="M667.1 102V116" stroke="#FF6A5E" stroke-width="1.2"/>
+          <text x="1168" y="112" text-anchor="end" font-family="Consolas, SFMono-Regular, Menlo, monospace" font-size="20" font-weight="700" fill="#D7DEE8">51.0<tspan font-size="10" fill="#6A7684">%</tspan></text>
           <path d="M32 133H1168" stroke="#1A1A22" stroke-width=".7" opacity=".75"/>
         </g>
       
         <g class="reveal" style="animation-delay:0.15s">
           <text x="32" y="155" font-family="Consolas, SFMono-Regular, Menlo, monospace" font-size="10" letter-spacing="1" fill="#8D0A0A">02</text>
           <text x="66" y="155" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" letter-spacing="1.2" fill="#D7DEE8">JAVA</text>
-          <text x="280" y="155" text-anchor="end" font-family="Consolas, SFMono-Regular, Menlo, monospace" font-size="10" letter-spacing="1" fill="#576271">965.2 KB</text>
+          <text x="280" y="155" text-anchor="end" font-family="Consolas, SFMono-Regular, Menlo, monospace" font-size="10" letter-spacing="1" fill="#576271">1.01 MB</text>
           <rect x="300" y="147" width="720" height="10" fill="#0E0E12" stroke="#1D1D26"/>
           <g class="fillbar" style="animation-delay:0.32s">
-            <rect x="300" y="147" width="126.1" height="10" fill="url(#barGrad)"/>
-            <rect x="300" y="147" width="126.1" height="1.2" fill="#FF9A8E" opacity=".4"/>
+            <rect x="300" y="147" width="131.2" height="10" fill="url(#barGrad)"/>
+            <rect x="300" y="147" width="131.2" height="1.2" fill="#FF9A8E" opacity=".4"/>
           </g>
-          <path d="M426.1 145V159" stroke="#7A0707" stroke-width="1.2"/>
-          <text x="1168" y="155" text-anchor="end" font-family="Consolas, SFMono-Regular, Menlo, monospace" font-size="20" font-weight="700" fill="#D7DEE8">17.5<tspan font-size="10" fill="#6A7684">%</tspan></text>
+          <path d="M431.2 145V159" stroke="#7A0707" stroke-width="1.2"/>
+          <text x="1168" y="155" text-anchor="end" font-family="Consolas, SFMono-Regular, Menlo, monospace" font-size="20" font-weight="700" fill="#D7DEE8">18.2<tspan font-size="10" fill="#6A7684">%</tspan></text>
           <path d="M32 176H1168" stroke="#1A1A22" stroke-width=".7" opacity=".75"/>
         </g>
       
@@ -162,18 +162,18 @@
           <text x="280" y="198" text-anchor="end" font-family="Consolas, SFMono-Regular, Menlo, monospace" font-size="10" letter-spacing="1" fill="#576271">783.3 KB</text>
           <rect x="300" y="190" width="720" height="10" fill="#0E0E12" stroke="#1D1D26"/>
           <g class="fillbar" style="animation-delay:0.44s">
-            <rect x="300" y="190" width="102.3" height="10" fill="url(#barGrad)"/>
-            <rect x="300" y="190" width="102.3" height="1.2" fill="#FF9A8E" opacity=".4"/>
+            <rect x="300" y="190" width="98.9" height="10" fill="url(#barGrad)"/>
+            <rect x="300" y="190" width="98.9" height="1.2" fill="#FF9A8E" opacity=".4"/>
           </g>
-          <path d="M402.3 188V202" stroke="#7A0707" stroke-width="1.2"/>
-          <text x="1168" y="198" text-anchor="end" font-family="Consolas, SFMono-Regular, Menlo, monospace" font-size="20" font-weight="700" fill="#D7DEE8">14.2<tspan font-size="10" fill="#6A7684">%</tspan></text>
+          <path d="M398.9 188V202" stroke="#7A0707" stroke-width="1.2"/>
+          <text x="1168" y="198" text-anchor="end" font-family="Consolas, SFMono-Regular, Menlo, monospace" font-size="20" font-weight="700" fill="#D7DEE8">13.7<tspan font-size="10" fill="#6A7684">%</tspan></text>
           <path d="M32 219H1168" stroke="#1A1A22" stroke-width=".7" opacity=".75"/>
         </g>
       
         <g class="reveal" style="animation-delay:0.29s">
           <text x="32" y="241" font-family="Consolas, SFMono-Regular, Menlo, monospace" font-size="10" letter-spacing="1" fill="#8D0A0A">04</text>
           <text x="66" y="241" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" letter-spacing="1.2" fill="#D7DEE8">CSS</text>
-          <text x="280" y="241" text-anchor="end" font-family="Consolas, SFMono-Regular, Menlo, monospace" font-size="10" letter-spacing="1" fill="#576271">287.3 KB</text>
+          <text x="280" y="241" text-anchor="end" font-family="Consolas, SFMono-Regular, Menlo, monospace" font-size="10" letter-spacing="1" fill="#576271">297.1 KB</text>
           <rect x="300" y="233" width="720" height="10" fill="#0E0E12" stroke="#1D1D26"/>
           <g class="fillbar" style="animation-delay:0.56s">
             <rect x="300" y="233" width="37.5" height="10" fill="url(#barGrad)"/>
@@ -190,31 +190,31 @@
           <text x="280" y="284" text-anchor="end" font-family="Consolas, SFMono-Regular, Menlo, monospace" font-size="10" letter-spacing="1" fill="#576271">199.1 KB</text>
           <rect x="300" y="276" width="720" height="10" fill="#0E0E12" stroke="#1D1D26"/>
           <g class="fillbar" style="animation-delay:0.68s">
-            <rect x="300" y="276" width="26.0" height="10" fill="url(#barGrad)"/>
-            <rect x="300" y="276" width="26.0" height="1.2" fill="#FF9A8E" opacity=".4"/>
+            <rect x="300" y="276" width="25.1" height="10" fill="url(#barGrad)"/>
+            <rect x="300" y="276" width="25.1" height="1.2" fill="#FF9A8E" opacity=".4"/>
           </g>
-          <path d="M326.0 274V288" stroke="#7A0707" stroke-width="1.2"/>
-          <text x="1168" y="284" text-anchor="end" font-family="Consolas, SFMono-Regular, Menlo, monospace" font-size="20" font-weight="700" fill="#D7DEE8">3.6<tspan font-size="10" fill="#6A7684">%</tspan></text>
+          <path d="M325.1 274V288" stroke="#7A0707" stroke-width="1.2"/>
+          <text x="1168" y="284" text-anchor="end" font-family="Consolas, SFMono-Regular, Menlo, monospace" font-size="20" font-weight="700" fill="#D7DEE8">3.5<tspan font-size="10" fill="#6A7684">%</tspan></text>
           <path d="M32 305H1168" stroke="#1A1A22" stroke-width=".7" opacity=".75"/>
         </g>
       
         <g class="reveal" style="animation-delay:0.43s">
           <text x="32" y="327" font-family="Consolas, SFMono-Regular, Menlo, monospace" font-size="10" letter-spacing="1" fill="#8D0A0A">06</text>
           <text x="66" y="327" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" letter-spacing="1.2" fill="#D7DEE8">HTML</text>
-          <text x="280" y="327" text-anchor="end" font-family="Consolas, SFMono-Regular, Menlo, monospace" font-size="10" letter-spacing="1" fill="#576271">153.1 KB</text>
+          <text x="280" y="327" text-anchor="end" font-family="Consolas, SFMono-Regular, Menlo, monospace" font-size="10" letter-spacing="1" fill="#576271">157.0 KB</text>
           <rect x="300" y="319" width="720" height="10" fill="#0E0E12" stroke="#1D1D26"/>
           <g class="fillbar" style="animation-delay:0.80s">
-            <rect x="300" y="319" width="20.0" height="10" fill="url(#barGrad)"/>
-            <rect x="300" y="319" width="20.0" height="1.2" fill="#FF9A8E" opacity=".4"/>
+            <rect x="300" y="319" width="19.8" height="10" fill="url(#barGrad)"/>
+            <rect x="300" y="319" width="19.8" height="1.2" fill="#FF9A8E" opacity=".4"/>
           </g>
-          <path d="M320.0 317V331" stroke="#7A0707" stroke-width="1.2"/>
+          <path d="M319.8 317V331" stroke="#7A0707" stroke-width="1.2"/>
           <text x="1168" y="327" text-anchor="end" font-family="Consolas, SFMono-Regular, Menlo, monospace" font-size="20" font-weight="700" fill="#D7DEE8">2.8<tspan font-size="10" fill="#6A7684">%</tspan></text>
           <path d="M32 348H1168" stroke="#1A1A22" stroke-width=".7" opacity=".75"/>
         </g>
       
     <g class="reveal" style="animation-delay:.8s">
       <path d="M1 370H1199" stroke="#232C37"/>
-      <text x="32" y="398" font-family="Consolas, SFMono-Regular, Menlo, monospace" font-size="10" letter-spacing="2" fill="#677381">SOURCE MASS <tspan fill="#D7DEE8">5.38 MB</tspan></text>
+      <text x="32" y="398" font-family="Consolas, SFMono-Regular, Menlo, monospace" font-size="10" letter-spacing="2" fill="#677381">SOURCE MASS <tspan fill="#D7DEE8">5.57 MB</tspan></text>
       <text x="432" y="398" font-family="Consolas, SFMono-Regular, Menlo, monospace" font-size="10" letter-spacing="2" fill="#677381">DETECTED <tspan fill="#D7DEE8">14</tspan> LANGUAGES</text>
       <text x="1168" y="398" text-anchor="end" font-family="Consolas, SFMono-Regular, Menlo, monospace" font-size="10" letter-spacing="2" fill="#5E6470">LOADOUT INDEX 03 / 06</text>
     </g>
