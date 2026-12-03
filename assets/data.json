@@ -1,6 +1,6 @@
 {
   "login": "mohdziauddin2006-cloud",
-  "generatedAt": "2026-12-02T06:14:59.328Z",
+  "generatedAt": "2026-12-03T09:26:04.497Z",
   "source": "graphql",
   "profile": {
     "name": "Mohd Zia Uddin",
@@ -9,20 +9,20 @@
     "following": 6
   },
   "stats": {
-    "contributions": 277,
-    "commits": 268,
+    "contributions": 295,
+    "commits": 285,
     "pullRequests": 0,
     "issues": 0,
-    "repositories": 8,
+    "repositories": 9,
     "stars": 6,
     "forks": 0,
     "followers": 2,
     "following": 6,
-    "activeDays": 35,
-    "currentStreak": 10,
-    "longestStreak": 10,
+    "activeDays": 37,
+    "currentStreak": 12,
+    "longestStreak": 12,
     "topLanguage": "JavaScript",
-    "totalBytes": 5941824,
+    "totalBytes": 6989214,
     "peak": {
       "count": 30,
       "date": "2026-09-20"
@@ -31,73 +31,73 @@
   "languages": [
     {
       "name": "JavaScript",
-      "size": 3073335,
-      "percent": 51.723763611981774
+      "size": 3779592,
+      "percent": 54.0774971262863
     },
     {
       "name": "Java",
-      "size": 1069238,
-      "percent": 17.995113958272746
+      "size": 1308897,
+      "percent": 18.72738479605861
     },
     {
       "name": "C++",
       "size": 802057,
-      "percent": 13.498498104285822
+      "percent": 11.475639463893938
     },
     {
       "name": "CSS",
-      "size": 305769,
-      "percent": 5.146046062623195
+      "size": 353739,
+      "percent": 5.06121289175006
+    },
+    {
+      "name": "HTML",
+      "size": 211523,
+      "percent": 3.026420424385346
     },
     {
       "name": "C",
       "size": 203906,
-      "percent": 3.431707166015015
-    },
-    {
-      "name": "HTML",
-      "size": 160789,
-      "percent": 2.7060545717947893
+      "percent": 2.917438212651666
     },
     {
       "name": "Objective-C",
       "size": 105152,
-      "percent": 1.769692269579173
+      "percent": 1.5044896321675085
     },
     {
       "name": "Python",
-      "size": 79769,
-      "percent": 1.3425002154220658
+      "size": 79958,
+      "percent": 1.1440199141133751
     },
     {
       "name": "Kotlin",
       "size": 77546,
-      "percent": 1.305087461358667
+      "percent": 1.109509595785735
     },
     {
       "name": "PowerShell",
-      "size": 39853,
-      "percent": 0.6707199674712682
+      "size": 42434,
+      "percent": 0.6071355090858571
     },
     {
       "name": "Verilog",
       "size": 15626,
-      "percent": 0.26298321862108337
+      "percent": 0.2235730655836264
     },
     {
       "name": "CMake",
       "size": 6092,
-      "percent": 0.10252743938561626
+      "percent": 0.08716287697014286
     },
     {
       "name": "Shell",
       "size": 2467,
-      "percent": 0.04151923719046542
+      "percent": 0.035297245155177674
     },
     {
       "name": "Standard ML",
       "size": 225,
-      "percent": 0.003786715998319708
+      "percent": 0.003219246112653011
     }
   ],
   "weeks": [
@@ -1777,20 +1777,20 @@
         },
         {
           "date": "2026-12-01",
-          "contributionCount": 22
+          "contributionCount": 24
         },
         {
           "date": "2026-12-02",
-          "contributionCount": 0
+          "contributionCount": 14
+        },
+        {
+          "date": "2026-12-03",
+          "contributionCount": 2
         }
       ]
     }
   ],
   "last14": [
-    {
-      "date": "2026-11-19",
-      "contributionCount": 2
-    },
     {
       "date": "2026-11-20",
       "contributionCount": 5
@@ -1837,14 +1837,32 @@
     },
     {
       "date": "2026-12-01",
-      "contributionCount": 22
+      "contributionCount": 24
     },
     {
       "date": "2026-12-02",
-      "contributionCount": 0
+      "contributionCount": 14
+    },
+    {
+      "date": "2026-12-03",
+      "contributionCount": 2
     }
   ],
   "nodes": [
+    {
+      "name": "superbox-liquid-glass",
+      "file": "superbox-liquid-glass.svg",
+      "htmlUrl": "https://github.com/mohdziauddin2006-cloud/superbox-liquid-glass",
+      "description": "Rich Classic Liquid Glass UI skill & zero-dependency WebGL2 optical refraction system (Obsidian Dark + Warm Gold) for Desktop, Mobile & TV.",
+      "language": "HTML",
+      "languageColor": "#e34c26",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2026-12-03T09:24:50Z",
+      "release": null,
+      "pinned": false,
+      "status": "ACTIVE"
+    },
     {
       "name": "superbox",
       "file": "superbox.svg",
@@ -1854,10 +1872,10 @@
       "languageColor": "#f1e05a",
       "stars": 3,
       "forks": 0,
-      "pushedAt": "2026-12-01T11:04:21Z",
-      "release": "v1.5.1",
+      "pushedAt": "2026-12-02T12:16:15Z",
+      "release": "v2.0.0",
       "pinned": false,
-      "status": "V1.5.1"
+      "status": "V2.0.0"
     },
     {
       "name": "verilog-labs",
@@ -1953,10 +1971,10 @@
     "languageColor": "#f1e05a",
     "stars": 1,
     "forks": 0,
-    "pushedAt": "2026-12-01T08:00:39Z",
+    "pushedAt": "2026-12-02T06:15:00Z",
     "release": null,
     "pinned": false,
     "status": "ACTIVE"
   },
-  "fingerprint": "9a2e15d3b3819ed7c2d0370bc985878913663b6b"
+  "fingerprint": "727fe764f8e73caa8d29cec36a9ae5d40f75e110"
 }
