@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 252" width="600" height="252" role="img" aria-labelledby="nTitle nDesc">
-  <title id="nTitle">superbox-liquid-glass — HTML — ACTIVE</title>
-  <desc id="nDesc">Rich Classic Liquid Glass UI skill &amp; zero-dependency WebGL2 optical refraction system (Obsidian Dark + Warm Gold) for Desktop, Mobile &amp; TV.</desc>
+  <title id="nTitle">zai-liquid-glass — HTML — ACTIVE</title>
+  <desc id="nDesc">Zai Liquid Glass — Rich Classic WebGL2 optical refraction UI skill &amp; zero-dependency glass design system (Obsidian Dark + Warm Gold) for Desktop, Mobile &amp; TV.</desc>
   <defs>
     <linearGradient id="nBg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#0B0B0E"/>
@@ -65,14 +65,14 @@
       <circle cx="574" cy="50" r="1.2" fill="#3C3C48" stroke="none"/>
     </g>
   
-    <text x="26" y="74" font-family="Arial Black, Impact, sans-serif" font-size="21" font-weight="900" letter-spacing=".8" fill="#EEF2F6">SUPERBOX-LIQUID-GLASS</text>
+    <text x="26" y="74" font-family="Arial Black, Impact, sans-serif" font-size="21" font-weight="900" letter-spacing=".8" fill="#EEF2F6">ZAI-LIQUID-GLASS</text>
 
     <path d="M26 86H574" stroke="#26262F"/>
     <path d="M26 86H126" stroke="url(#nRed)" stroke-width="2"/>
 
     <g font-family="Consolas, SFMono-Regular, Menlo, monospace" font-size="12" fill="#9AA2AE">
-      <text x="26" y="106">Rich Classic Liquid Glass UI skill &amp; zero-dependency WebGL2 optical</text>
-      <text x="26" y="122">refraction system (Obsidian Dark + Warm Gold) for Desktop, Mobile &amp; TV.</text>
+      <text x="26" y="106">Zai Liquid Glass — Rich Classic WebGL2 optical refraction UI skill &amp;</text>
+      <text x="26" y="122">zero-dependency glass design system (Obsidian Dark + Warm Gold) for Deskt…</text>
     </g>
 
     <path d="M26 148H574" stroke="#1D1D26"/>
