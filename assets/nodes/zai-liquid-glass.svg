@@ -50,8 +50,8 @@
     <path d="M587 8L599 20" stroke="#E11D48" stroke-width="1.1" opacity=".55"/>
 
     <rect x="26" y="22" width="6" height="6" fill="#E10600" class="pulse"/>
-    <text x="38" y="28" font-family="Consolas, SFMono-Regular, Menlo, monospace" font-size="9" letter-spacing="2" fill="#6B6B78">NODE_01</text>
-    <text x="574" y="240" text-anchor="end" font-family="Consolas, SFMono-Regular, Menlo, monospace" font-size="7.5" letter-spacing="1.8" fill="#3E3E48">UC-N01</text>
+    <text x="38" y="28" font-family="Consolas, SFMono-Regular, Menlo, monospace" font-size="9" letter-spacing="2" fill="#6B6B78">NODE_02</text>
+    <text x="574" y="240" text-anchor="end" font-family="Consolas, SFMono-Regular, Menlo, monospace" font-size="7.5" letter-spacing="1.8" fill="#3E3E48">UC-N02</text>
   
     
       <rect x="515" y="14" width="59" height="18" fill="#0B0B0E" stroke="#26262F"/>
