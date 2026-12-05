@@ -1,6 +1,6 @@
 {
   "login": "mohdziauddin2006-cloud",
-  "generatedAt": "2026-12-05T11:16:30.587Z",
+  "generatedAt": "2026-12-05T19:37:36.586Z",
   "source": "graphql",
   "profile": {
     "name": "Mohd Zia Uddin",
@@ -14,7 +14,7 @@
     "pullRequests": 0,
     "issues": 0,
     "repositories": 9,
-    "stars": 5,
+    "stars": 7,
     "forks": 0,
     "followers": 2,
     "following": 6,
@@ -1859,7 +1859,7 @@
       "description": "A private library for films, series, anime, live TV and comics - offline AI search, verified VPN, parallel downloads and Player Pro. Windows, Linux, Android and Android TV.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": 3,
+      "stars": 5,
       "forks": 0,
       "pushedAt": "2026-12-04T17:27:32Z",
       "release": "v2.0.0",
@@ -1974,10 +1974,10 @@
     "languageColor": "#f1e05a",
     "stars": 1,
     "forks": 0,
-    "pushedAt": "2026-12-05T00:18:44Z",
+    "pushedAt": "2026-12-05T11:16:31Z",
     "release": null,
     "pinned": false,
     "status": "ACTIVE"
   },
-  "fingerprint": "3e89b32b46ab538c17d673bf59632fdbcf2a69aa"
+  "fingerprint": "42c2cd17b3b7b26593c6ce7f96a8cb29d5c188bc"
 }
